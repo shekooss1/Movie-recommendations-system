@@ -1,0 +1,182 @@
+```gitignore
+# ==========================================
+# PYTHON ENVIRONMENTS
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.python-version
+
+# ==========================================
+# PYTHON CACHE
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+.pyre/
+.pytype/
+.tox/
+.nox/
+
+# ==========================================
+# DATASETS
+# ==========================================
+
+# Dataset files
+*.csv
+*.dat
+*.tsv
+*.tar
+*.tar.gz
+*.zip
+
+# Dataset directories
+Songs dataset/
+Movies dataset/
+ML/Songs dataset/
+ML/Movies dataset/
+
+# ==========================================
+# MACHINE LEARNING MODELS
+# ==========================================
+
+# Trained models
+*.keras
+*.h5
+*.hdf5
+*.pkl
+*.joblib
+*.model
+*.weights
+
+# TensorFlow / Keras artifacts
+ML/artifacts/
+artifacts/
+saved_model/
+checkpoints/
+
+# TensorFlow checkpoints
+checkpoint
+*.ckpt
+*.index
+*.data-*
+
+# NumPy generated data
+*.npy
+*.npz
+
+# ==========================================
+# JUPYTER
+# ==========================================
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ==========================================
+# ENVIRONMENT VARIABLES / SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+.envrc
+.streamlit/secrets.toml
+.pypirc
+
+# ==========================================
+# IDE / EDITORS
+# ==========================================
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+.ropeproject
+
+# ==========================================
+# PYTHON PACKAGING
+# ==========================================
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==========================================
+# LOGS / TEMPORARY FILES
+# ==========================================
+*.log
+*.tmp
+*.temp
+tempCodeRunnerFile.py
+
+# ==========================================
+# TESTING / COVERAGE
+# ==========================================
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+nosetests.xml
+*.cover
+*.py.cover
+.hypothesis/
+
+# ==========================================
+# DATABASES
+# ==========================================
+*.sqlite
+*.sqlite3
+*.db
+db.sqlite3
+db.sqlite3-journal
+
+# ==========================================
+# DOCKER / SERVICES
+# ==========================================
+celerybeat-schedule*
+celerybeat.pid
+*.rdb
+*.aof
+*.pid
+
+# ==========================================
+# OS FILES
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# OTHER
+# ==========================================
+.cache/
+.site/
+.pybuilder/
+target/
+.pdm-python
+.pdm-build/
+.pixi/
+__pypackages__/
+marimo/_static/
+marimo/_lsp/
+__marimo__/
+.abstra/
+.webassets-cache/
+.scrapy/
+instance/
+local_settings.py

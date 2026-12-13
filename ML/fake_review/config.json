@@ -1,0 +1,8 @@
+{
+    "t_pending": 0.44234276,
+    "t_block": 0.72340715,
+    "class_mapping": {
+        "0": "genuine",
+        "1": "fake"
+    }
+}
