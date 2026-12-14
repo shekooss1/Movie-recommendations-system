@@ -18,7 +18,11 @@ public class MovieService {
     public MovieService(MovieRepository movies) { this.movies = movies; }
 
     public Page<MovieDto> page(Pageable pageable) {
-        return movies.findAll(pageable).map(MovieDto::from);
+        return search(null, null, null, null, pageable);
+    }
+
+    public Page<MovieDto> search(String title, Integer fromYear, Integer toYear, String genre, Pageable pageable) {
+        return movies.search(title, fromYear, toYear, genre, pageable).map(MovieDto::from);
     }
 
     public MovieDto byId(Long id) {

@@ -8,6 +8,21 @@ main { flex: 1; }
 .section-title { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
 .section-title::before { content: ''; width: 5px; height: 24px; border-radius: 3px; background: var(--gradient); }
 
+.movie-filters { display: grid; grid-template-columns: minmax(240px, 1fr) auto; gap: 14px;
+                 padding: 16px; margin-bottom: 22px; background: var(--surface);
+                 border: 1px solid var(--border); border-radius: var(--radius); }
+.movie-search { position: relative; display: flex; align-items: center; }
+.movie-search svg { position: absolute; left: 14px; width: 19px; height: 19px; fill: none;
+                    stroke: var(--muted); stroke-width: 1.8; pointer-events: none; }
+.movie-search input { padding-left: 44px; }
+.filter-fields { display: flex; gap: 10px; }
+.filter-fields label { display: grid; gap: 5px; min-width: 112px; color: var(--muted); font-size: 12px; }
+.filter-fields input, .filter-fields select { padding: 10px 12px; }
+.filter-fields label:last-child { min-width: 150px; }
+.empty-results { padding: 32px 12px; color: var(--muted); text-align: center; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
+           clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
 /* ---------- buttons ---------- */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 20px;
        border-radius: 999px; border: 1px solid transparent; font-weight: 600; text-decoration: none;
@@ -151,6 +166,14 @@ main { flex: 1; }
   .details { flex-direction: column; align-items: flex-start; }
   .details .poster-wrap { width: 180px; }
   .user-chip span { display: none; }
+  .movie-filters { grid-template-columns: 1fr; }
+  .filter-fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .filter-fields label, .filter-fields label:last-child { min-width: 0; }
+}
+
+@media (max-width: 520px) {
+  .filter-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .filter-fields label:last-child { grid-column: 1 / -1; }
 }
 
 .stars { display: flex; align-items: center; gap: 4px; margin: 12px 0; flex-wrap: wrap; }
